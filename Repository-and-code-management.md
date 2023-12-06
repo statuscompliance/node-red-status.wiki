@@ -50,21 +50,16 @@ body
 <div id='id2'/>
 
 ### 2. Repository structure 
-Claro, esta estructura de carpetas denota un proyecto de Node-RED típico. 'lib', 'node_modules' y 'nodes' contienen bibliotecas, módulos de Node.js y nodos personalizados respectivamente. Los archivos '.config.nodes' y '.config.nodes.json.backup' guardan la configuración de nodos, mientras que '.config.users' y '.config.users.json.backup' almacenan la configuración de usuarios. 'index', 'package', 'package-lock' son archivos relacionados con la configuración y dependencias del proyecto, mientras que 'settings' posiblemente contenga ajustes adicionales. Esta estructura proporciona los elementos esenciales para el desarrollo, configuración y gestión de flujos de datos en Node-RED.
+This Node-RED repository comprises several key components. The 'documents' directory stores example documents, aiding in understanding the implementation. The 'flows' directory, on the other hand, houses all subflows developed within the project, providing segmented functionalities. The 'flows.json' file contains comprehensive examples showcasing the usage of every component within the 'status' project. Alongside these directories, the repository includes essential files such as '.gitignore', 'README.md', 'package.json', and 'settings.js', each contributing to the repository's functionality, documentation, and configuration.
 
 ```
-- lib
-- node_modules
-- nodes
-- .config.nodes
-- .config.nodes.json.backup
-- .config.runtime
-- .config.users
-- .config.users.json.backup
-- index
+- documents 
+- flows
+- .gitignore
+- README.md
 - package
-- package-lock
-- settings
+- flows.json
+- settings.js
 ```
 <div id='id3'/>
 
