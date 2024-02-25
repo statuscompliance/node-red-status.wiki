@@ -54,7 +54,7 @@ This Node-RED repository comprises several key components. The 'documents' direc
 
 ```
 - documents 
-- flows
+- nodes
 - .gitignore
 - README.md
 - package
