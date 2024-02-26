@@ -2,17 +2,6 @@
 <h1 align="center">Repository and code management</h1>
 <h6 align="center">Document containing the branching strategy, commit policy, pull requests strategy, versioning policy and folder structure</h6>
 
-## Table of Contents
-
-1. [*Commits* policy.](#id1)
-2. [Repository structure](#id2)
-3. [Branching strategy](#id3)
-    1. [Main branches.](#id3.1)
-    2. [Fixing production bugs.](#id3.2)
-    3. [Release branches](#id3.3)
-4. [Pull requests strategy](#id4)
-5. [Versioning policy.](#id5)
-
  <div id='id1'/>
 
 ### 1. Commits policy 
